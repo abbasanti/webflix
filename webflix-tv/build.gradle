@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ar.santi.webflixtv'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'ar.santi.webflixtv'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '0.1'
+    }
+}
+dependencies { implementation 'androidx.core:core:1.13.1' }
